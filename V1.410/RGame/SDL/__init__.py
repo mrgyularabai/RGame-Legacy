@@ -1,0 +1,8 @@
+from .Math import*
+from .Random import*
+from .Reference import*
+from .Time import*
+TimeInit()
+from ._SDL import*
+from .Log import*
+from .Exceptions import*
