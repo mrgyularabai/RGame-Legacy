@@ -8,7 +8,7 @@ class RG_MainPhysics:
     def __init__(self, mainScriptTick, interval, name) -> None:
         
         try:
-            self.C_Physics = cdll.LoadLibrary(".\\RGame\\Physics\\Physics.dll");
+            self.C_Physics = cdll.LoadLibrary("C:\_Projects\public\RGame-Legacy\V0.970\RGame\Physics\Physics.dll");
         except:
             raise FileNotFoundError("Physics.dll was not found by RGame. ")
         
